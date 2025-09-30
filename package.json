@@ -1,0 +1,32 @@
+{
+  "name": "namaste-react",
+  "version": "1.0.0",
+  "description": "This is React project",
+ 
+  "scripts": {
+    "start":"parcel index.html",
+    "build":"parcel build index.html",
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ahilya1/-React.git"
+  },
+  "author": "Ahilya pawar",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ahilya1/-React/issues"
+  },
+  "homepage": "https://github.com/ahilya1/-React#readme",
+  "devDependencies": {
+    "parcel": "^2.11.0",
+    "process": "^0.11.10"
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "browserlist":[
+    "last 2 versions"
+  ]
+}
